@@ -1,0 +1,5 @@
+{
+  "name": "ResumeAI Evaluator",
+  "description": "An AI-powered resume analysis tool that provides suitability scores, skill gaps, and professional improvement suggestions.",
+  "requestFramePermissions": []
+}
